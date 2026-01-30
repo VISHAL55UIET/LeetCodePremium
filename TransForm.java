@@ -13,8 +13,6 @@ public class TransForm{
         while(left<=right){
           int leftValue =  CalQuadratic(a,b,c,nums[left]);
           int rightValue =  CalQuadratic(a, b, c, nums[right]);
-
-
              if(a<0){  // prabola openDownword direction
             if(leftValue<=rightValue){
                ans[idx]=leftValue;
