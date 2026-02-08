@@ -6,7 +6,7 @@ public class MaxProfitSubarra {
          int currentCost = 0;
          int maxProfit = 0;
          for(int right = 0;right<cost.length;right++){
-          currentCost+=cost[right];
+          currentCost+=cost[right]; 
           currentProfit+=profit[right];
 
           // shrink the windo;
